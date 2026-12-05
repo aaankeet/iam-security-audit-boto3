@@ -1,4 +1,4 @@
-# Automated AWS IAM Security Auditor
+dddddddddddddddddd# Automated AWS IAM Security Auditor
 
 An event-driven, serverless security auditing tool built with **Terraform** and **Python (`boto3`)**. This project continuously monitors an AWS account for identity misconfigurations—specifically stale IAM access keys, console users without MFA, and overly permissive policies—and dispatches automated security alerts via Amazon SNS.
 
